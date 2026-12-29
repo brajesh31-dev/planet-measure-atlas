@@ -1,0 +1,3 @@
+# Accessibility
+
+Native select controls and buttons support keyboard, pointer and mobile native selection. The SVG includes a descriptive title and mode-aware description, and the comparative receipt provides exact derived text values regardless of geometry or color perception. Both log markers are separated vertically and directly labelled A/B; linear circles have planet names. Table caption, column headers and row headers provide semantic data navigation. A status updates comparison and row count. The responsive design collapses comparison columns; the wide data table scrolls inside its own boundary. No animation, time limits or sound required; no formal WCAG certification.
