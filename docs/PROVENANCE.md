@@ -1,0 +1,5 @@
+# Data provenance
+
+NASA Goddard NSSDCA official metric table: https://nssdc.gsfc.nasa.gov/planetary/factsheet/ (site states last updated 13 November 2026; accessed 29 December 2026). Selected only eight planet rows, equatorial Diameter (km) and Orbital Period (days). Source explanatory notes https://nssdc.gsfc.nasa.gov/planetary/factsheet/planetfact_notes.html (last updated 20 December 2021) specify diameter through the equator and tropical period from vernal equinox to vernal equinox. These are rounded table values; individual detailed fact sheets may differ because of precision and period definitions. Earth normalization is calculated from these numbers, not copied from the separately rounded ratio table. Moon/Pluto omitted because the scope is eight planets.
+
+Independent comparison is conceptually inspired by the 2022 Global Game Jam theme Duality, as listed on https://globalgamejam.org/history. No participation, affiliation, contest entry, source import or prize is claimed. Chart geometry and the decorative atlas plate are original; no NASA logos, photographs or distinctive graphics are copied. No audio or protected media.
