@@ -1,0 +1,3 @@
+# Security
+
+Static educational atlas, no personal data, account, storage, backend or credential input. Facts are a fixed local snapshot. Select values are validated by the model; DOM text uses textContent, SVG geometry uses validated numbers. The browser test server serves only known project paths over loopback. Report reproducible security issues via repository Security where enabled; never post secrets publicly. No SLA is claimed.
