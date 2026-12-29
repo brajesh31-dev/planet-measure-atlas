@@ -1,0 +1,3 @@
+# Contributing
+
+Verify proposed data changes directly against the official metric sheet and notes, retaining units, dates, precision and definitions. Update fixed regression values with provenance, never silently mix equatorial and mean diameters or tropical and sidereal periods. Preserve keyboard/native selection, numeric receipt and difference between linear and log encodings. New original assets only; no runtime dependencies or navigation claims.
