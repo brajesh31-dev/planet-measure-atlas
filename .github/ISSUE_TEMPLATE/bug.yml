@@ -1,0 +1,16 @@
+name: Atlas discrepancy
+description: Report a reproducible value or display discrepancy
+title: "[Bug]: "
+body:
+  - type: textarea
+    id: targets
+    attributes:
+      label: Selected planets, scale mode, source date
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual values, browser and viewport
+    validations:
+      required: true
