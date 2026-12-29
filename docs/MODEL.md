@@ -1,0 +1,7 @@
+# Comparison model
+
+Eight immutable rows are sourced from the NASA metric sheet. Group inner contains Mercury, Venus, Earth, Mars; outer contains Jupiter, Saturn, Uranus, Neptune. Ascending order uses the selected numeric column; source order is the standard orbital ordering without displaying orbital distances.
+
+Given selected rows A and B, diameter ratio = B diameter / A diameter; period ratio = B period / A period. Earth-normalized diameters divide the input diameter by 12,756. All denominators are positive. Display rounds to three decimals; calculations retain full JavaScript numeric precision based on rounded source numbers.
+
+For linear view, diagram radius is 100 × diameter / 142984. Thus diameter ratio is exactly represented by the ratio of radii; centre positions are arbitrary. For logarithmic view, marker x = 50 + 460 × log10(diameter/4879)/log10(142984/4879). Each marker has fixed radius 6. The inverse is 4879 × (142984/4879)^((x−50)/460), tested independently. This logarithmic transform compresses diameter differences; no physical size can be inferred from marker area. The two rows are separated to prevent collision when planets match. Neither mode encodes orbit distances, positions or motion.
